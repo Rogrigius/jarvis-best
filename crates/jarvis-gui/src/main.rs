@@ -94,11 +94,15 @@ fn main() {
             // commands
             tauri_commands::get_commands_count,
             tauri_commands::get_commands_list,
+            tauri_commands::save_command,
+            tauri_commands::delete_command,
 
             // voices
             tauri_commands::list_voices,
             tauri_commands::get_voice,
             tauri_commands::preview_voice,
+            tauri_commands::get_available_sounds,
+            tauri_commands::play_voice_sound,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
