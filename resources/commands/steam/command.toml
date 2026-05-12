@@ -1,0 +1,484 @@
+# Steam и запуск игр через протокол steam:// (Windows).
+# Требуется установленный Steam (регистрация steam:// в системе).
+
+[[commands]]
+id = "steam_open"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://open/main"]
+description = "Открыть или активировать окно Steam"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "открой стим",
+    "запусти стим",
+    "включи стим",
+    "стим",
+    "открой steam",
+    "запусти steam",
+    "хочу поиграть",
+]
+phrases.en = [
+    "open steam",
+    "launch steam",
+    "start steam",
+    "steam",
+    "let's play",
+]
+
+[[commands]]
+id = "steam_bigpicture"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://open/bigpicture"]
+description = "Режим Big Picture"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "биг пикчер",
+    "большой экран",
+    "режим для телевизора",
+    "steam big picture",
+]
+phrases.en = [
+    "big picture",
+    "steam big picture",
+    "tv mode",
+]
+
+[[commands]]
+id = "steam_library"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://open/library"]
+description = "Вкладка библиотеки"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "библиотека steam",
+    "мои игры в стиме",
+    "открой библиотеку стим",
+    "список игр steam",
+]
+phrases.en = [
+    "steam library",
+    "my steam games",
+    "open steam library",
+]
+
+[[commands]]
+id = "steam_store"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://store"]
+description = "Магазин Steam"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "магазин steam",
+    "открой магазин стим",
+    "витрина steam",
+]
+phrases.en = [
+    "steam store",
+    "open steam store",
+]
+
+[[commands]]
+id = "steam_downloads"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://open/downloads"]
+description = "Загрузки / обновления"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "загрузки steam",
+    "скачивания стим",
+    "обновления игр",
+    "очередь загрузок",
+]
+phrases.en = [
+    "steam downloads",
+    "download queue",
+    "game updates",
+]
+
+[[commands]]
+id = "steam_community"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://openurl/https://steamcommunity.com"]
+description = "Сообщество Steam"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "сообщество steam",
+    "стим комьюнити",
+    "открой сообщество",
+]
+phrases.en = [
+    "steam community",
+    "open community",
+]
+
+[[commands]]
+id = "steam_friends"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://open/friends"]
+description = "Список друзей"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "друзья steam",
+    "список друзей стим",
+    "кто в сети стим",
+]
+phrases.en = [
+    "steam friends",
+    "friends list",
+]
+
+[[commands]]
+id = "steam_close"
+type = "cli"
+cli_cmd = "taskkill"
+cli_args = ["/F", "/IM", "steam.exe", "/T"]
+description = "Принудительно закрыть Steam и дочерние процессы"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "закрой стим",
+    "выключи стим",
+    "выйди из стима",
+    "закрой steam",
+]
+phrases.en = [
+    "close steam",
+    "quit steam",
+    "exit steam",
+]
+
+[[commands]]
+id = "steam_restart"
+type = "cli"
+cli_cmd = "powershell"
+cli_args = [
+    "-NoProfile",
+    "-WindowStyle",
+    "Hidden",
+    "-Command",
+    "taskkill /F /IM steam.exe /T 2>$null; Start-Sleep -Seconds 2; Start-Process explorer.exe 'steam://open/main'",
+]
+description = "Перезапуск клиента Steam"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "перезапусти стим",
+    "ребут steam",
+    "перезагрузи стим",
+]
+phrases.en = [
+    "restart steam",
+    "reload steam",
+]
+
+# Популярные игры (AppID в Steam). Свой ID: правой кнопкой по игре → свойства → внизу.
+[[commands]]
+id = "game_launch_cs2"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://rungameid/730"]
+description = "Counter-Strike 2"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "запусти кс",
+    "запусти кс2",
+    "контра страйк",
+    "counter strike",
+    "кс го",
+]
+phrases.en = [
+    "launch cs2",
+    "start counter strike",
+    "open cs2",
+]
+
+[[commands]]
+id = "game_launch_dota2"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://rungameid/570"]
+description = "Dota 2"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "запусти доту",
+    "открой доту",
+    "открой доту 2",
+    "дота 2",
+    "dota",
+]
+phrases.en = [
+    "launch dota",
+    "start dota 2",
+]
+
+[[commands]]
+id = "game_launch_tf2"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://rungameid/440"]
+description = "Team Fortress 2"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "запусти тим фортрес",
+    "тф2",
+    "team fortress",
+]
+phrases.en = [
+    "launch tf2",
+    "team fortress",
+]
+
+[[commands]]
+id = "game_launch_rust"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "steam://rungameid/252490"]
+description = "Rust"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "запусти раст",
+    "rust",
+]
+phrases.en = [
+    "launch rust",
+    "start rust",
+]
+
+# Закрыть те же игры отдельными командами (steam_control.lua: PRESET_CLOSE_QUERY).
+[[commands]]
+id = "game_close_cs2"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 60000
+description = "Закрыть Counter-Strike 2 (процессы в папке установки Steam)"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "выключи кс",
+    "выключи кс2",
+    "выключи контру",
+    "выключи counter strike",
+    "закрой кс2",
+    "закрой counter strike",
+]
+phrases.en = [
+    "close cs2",
+    "quit cs2",
+    "exit cs2",
+    "kill cs2",
+]
+
+[[commands]]
+id = "game_close_dota2"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 60000
+description = "Закрыть Dota 2"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "выключи доту",
+    "выключи дота",
+    "выключи доту 2",
+    "выключи доту два",
+    "выключи дату",
+    "закрой доту",
+    "закрой дота",
+    "закрой доту 2",
+]
+phrases.en = [
+    "close dota",
+    "quit dota",
+    "exit dota 2",
+]
+
+[[commands]]
+id = "game_close_tf2"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 60000
+description = "Закрыть Team Fortress 2"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "выключи тф2",
+    "выключи тим фортрес",
+    "выключи team fortress",
+    "закрой тф2",
+]
+phrases.en = [
+    "close tf2",
+    "quit tf2",
+    "exit team fortress",
+]
+
+[[commands]]
+id = "game_close_rust"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 60000
+description = "Закрыть Rust"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "выключи раст",
+    "выключи rust",
+    "закрой раст",
+]
+phrases.en = [
+    "close rust",
+    "quit rust",
+    "exit rust",
+]
+
+# Запуск любой установленной игры по имени (appmanifest_*.acf во всех библиотеках Steam).
+# Пути: STEAMAPPS_ROOT (одна папка), steamapps_path.txt, авто из libraryfolders.vdf, иначе D:/SteamLibrary/steamapps.
+[[commands]]
+id = "steam_launch_by_name"
+type = "lua"
+script = "launch_game.lua"
+sandbox = "full"
+timeout = 20000
+description = "Запуск игры из библиотеки по названию (steam://rungameid)"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "запусти игру {game}",
+    "запустить игру {game}",
+    "запусти {game}",
+    "запустить {game}",
+    "открой игру {game}",
+    "открой {game}",
+    "запусти стим игру {game}",
+    "запусти из стима {game}",
+    "включи игру {game}",
+    "включи {game}",
+    "включи доту",
+    "включи дату",
+    "включи кс",
+    "включи кс2",
+]
+phrases.en = [
+    "launch game {game}",
+    "start game {game}",
+    "open game {game}",
+    "play {game} on steam",
+]
+
+slots.game.entity = "video game title or folder name in Steam library"
+slots.game.context = []
+
+# Игровой режим: закрыть окна (кроме Steam, Яндекс Музыки, системы, Jarvis) → Big Picture
+[[commands]]
+id = "steam_gaming_mode"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 90000
+description = "Закрыть лишние программы, Steam в Big Picture"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "переход в игровой режим",
+    "включи игровой режим",
+    "игровой режим",
+    "полный игровой режим",
+    "подготовь компьютер к игре",
+    "закрой всё кроме стима",
+]
+phrases.en = [
+    "gaming mode",
+    "full gaming mode",
+    "switch to gaming mode",
+    "prepare for gaming",
+]
+
+# Закрыть запущенную игру по названию из библиотеки
+[[commands]]
+id = "steam_close_game"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 60000
+description = "Завершить процессы игры по папке установки Steam"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "закрой игру {game}",
+    "закрыть игру {game}",
+    "закрой {game}",
+    "закрыть {game}",
+    "выключи игру {game}",
+    "заверши игру {game}",
+    "убей игру {game}",
+    # Без слота: Lua берёт игру из фразы (clean_game_query)
+    "закрой доту",
+    "закрыть доту",
+    "закрой дату",
+    "закрой кс",
+    "закрой кс го",
+    "закрой контру",
+    "закрой кс2",
+]
+phrases.en = [
+    "close game {game}",
+    "quit game {game}",
+    "exit game {game}",
+    "kill game {game}",
+]
+
+slots.game.entity = "installed Steam game title"
+slots.game.context = []
+
+# Перезапуск игры через Steam
+[[commands]]
+id = "steam_restart_game"
+type = "lua"
+script = "steam_control.lua"
+sandbox = "full"
+timeout = 90000
+description = "Закрыть процессы игры и снова запустить через steam://"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "перезапусти игру {game}",
+    "перезапустить игру {game}",
+    "перезапусти {game}",
+    "перезапустить {game}",
+    "ребут игру {game}",
+    "ребут {game}",
+    "перезапусти стим игру {game}",
+    "перезапусти игру в стиме {game}",
+    "перезапусти доту",
+    "перезапустить доту",
+    "перезапусти кс",
+    "ребут доту",
+]
+phrases.en = [
+    "restart game {game}",
+    "relaunch game {game}",
+]
+
+slots.game.entity = "installed Steam game title"
+slots.game.context = []

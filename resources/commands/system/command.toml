@@ -1,0 +1,233 @@
+# Системные команды через CLI (не требуют AutoHotkey).
+# Фразы под русский и английский интерфейс.
+
+[[commands]]
+id = "sys_notepad"
+type = "cli"
+cli_cmd = "notepad"
+cli_args = []
+phrases.ru = ["открой блокнот", "запусти блокнот", "блокнот"]
+phrases.en = ["open notepad", "notepad", "launch notepad"]
+
+[[commands]]
+id = "sys_explorer"
+type = "cli"
+cli_cmd = "explorer"
+cli_args = []
+phrases.ru = ["открой проводник", "проводник", "запусти проводник", "эксплорер"]
+phrases.en = ["open explorer", "file explorer", "launch explorer"]
+
+[[commands]]
+id = "sys_downloads"
+type = "cli"
+cli_cmd = "explorer"
+cli_args = ["shell:Downloads"]
+phrases.ru = ["открой загрузки", "папка загрузок", "загрузки"]
+phrases.en = ["open downloads", "downloads folder"]
+
+[[commands]]
+id = "sys_documents"
+type = "cli"
+cli_cmd = "explorer"
+cli_args = ["shell:Personal"]
+phrases.ru = ["открой документы", "папка документов", "документы"]
+phrases.en = ["open documents", "documents folder"]
+
+[[commands]]
+id = "sys_paint"
+type = "cli"
+cli_cmd = "mspaint"
+cli_args = []
+phrases.ru = ["открой паинт", "паинт", "рисование", "кисть"]
+phrases.en = ["open paint", "paint", "ms paint"]
+
+[[commands]]
+id = "sys_calc"
+type = "cli"
+cli_cmd = "calc"
+cli_args = []
+phrases.ru = ["открой калькулятор", "калькулятор", "посчитай"]
+phrases.en = ["open calculator", "calculator", "calc"]
+
+[[commands]]
+id = "sys_taskmgr"
+type = "cli"
+cli_cmd = "taskmgr"
+cli_args = []
+phrases.ru = ["диспетчер задач", "открой диспетчер задач", "процессы"]
+phrases.en = ["task manager", "open task manager"]
+
+[[commands]]
+id = "sys_snip"
+type = "cli"
+cli_cmd = "snippingtool"
+cli_args = []
+phrases.ru = ["ножницы", "снимок экрана", "скриншот", "открой ножницы"]
+phrases.en = ["snipping tool", "screenshot", "screen capture"]
+
+[[commands]]
+id = "sys_lock"
+type = "cli"
+cli_cmd = "rundll32"
+cli_args = ["user32.dll,LockWorkStation"]
+phrases.ru = ["заблокируй компьютер", "заблокируй пк", "экран блокировки", "лок экран"]
+phrases.en = ["lock computer", "lock pc", "lock screen"]
+
+[[commands]]
+id = "sys_settings"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["ms-settings:"]
+phrases.ru = ["открой параметры", "настройки windows", "параметры системы"]
+phrases.en = ["open settings", "windows settings", "system settings"]
+
+[[commands]]
+id = "sys_settings_wifi"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["ms-settings:network"]
+phrases.ru = ["настройки сети", "wifi", "вай фай", "беспроводная сеть"]
+phrases.en = ["network settings", "wifi settings"]
+
+[[commands]]
+id = "sys_settings_sound"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["ms-settings:sound"]
+phrases.ru = ["настройки звука", "громкость системы", "звук"]
+phrases.en = ["sound settings", "audio settings"]
+
+[[commands]]
+id = "sys_minimize_all"
+type = "cli"
+cli_cmd = "powershell"
+cli_args = ["-NoProfile", "-WindowStyle", "Hidden", "-Command", "(New-Object -ComObject Shell.Application).MinimizeAll()"]
+phrases.ru = ["сверни все окна", "покажи рабочий стол", "минимизируй окна"]
+phrases.en = ["minimize all windows", "show desktop", "minimize windows"]
+
+[[commands]]
+id = "sys_on_screen_keyboard"
+type = "cli"
+cli_cmd = "osk"
+cli_args = []
+phrases.ru = ["экранная клавиатура", "онскрин клавиатура"]
+phrases.en = ["on screen keyboard", "osk"]
+
+[[commands]]
+id = "sys_powershell"
+type = "cli"
+cli_cmd = "powershell"
+cli_args = []
+phrases.ru = ["открой повершелл", "powershell", "повер шелл"]
+phrases.en = ["open powershell", "powershell"]
+
+[[commands]]
+id = "sys_cmd"
+type = "cli"
+cli_cmd = "cmd"
+cli_args = []
+phrases.ru = ["открой командную строку", "cmd", "консоль", "терминал виндовс"]
+phrases.en = ["open command prompt", "cmd", "command prompt"]
+
+[[commands]]
+id = "sys_open_url_google"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["https://www.google.com"]
+phrases.ru = ["открой гугл в браузере", "сайт гугл", "поиск в гугл"]
+phrases.en = ["open google", "google in browser"]
+
+[[commands]]
+id = "sys_open_url_youtube"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["https://www.youtube.com"]
+phrases.ru = ["открой ютуб", "youtube", "ютюб"]
+phrases.en = ["open youtube", "youtube"]
+
+[[commands]]
+id = "sys_edge"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["microsoft-edge:"]
+phrases.ru = ["открой edge", "запусти эдж", "браузер edge"]
+phrases.en = ["open edge", "microsoft edge"]
+
+[[commands]]
+id = "sys_clipboard_settings"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["ms-settings:clipboard"]
+phrases.ru = ["буфер обмена", "настройки буфера"]
+phrases.en = ["clipboard settings"]
+
+[[commands]]
+id = "sys_privacy_microphone"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["ms-settings:privacy-microphone"]
+phrases.ru = ["настройки микрофона", "разрешения микрофона"]
+phrases.en = ["microphone privacy", "microphone settings"]
+
+# Выключение / перезагрузка Windows (через 60 с; отмена: «отмени выключение» или shutdown /a)
+[[commands]]
+id = "sys_shutdown"
+type = "cli"
+cli_cmd = "shutdown"
+cli_args = ["/s", "/t", "60"]
+description = "Запланировать выключение ПК через 60 с"
+phrases.ru = [
+    "выключи компьютер",
+    "выключи пк",
+    "выключи машину",
+    "заверши работу системы",
+    "выключи систему",
+    "выключение компьютера",
+    "шатдаун компьютера",
+]
+phrases.en = [
+    "shut down computer",
+    "shutdown computer",
+    "turn off computer",
+    "power off computer",
+    "shutdown the pc",
+]
+
+[[commands]]
+id = "sys_restart"
+type = "cli"
+cli_cmd = "shutdown"
+cli_args = ["/r", "/t", "60"]
+description = "Перезагрузка через 60 с"
+phrases.ru = [
+    "перезагрузи компьютер",
+    "перезагрузи пк",
+    "перезагрузка системы",
+    "ребут компьютера",
+    "рестарт компьютера",
+]
+phrases.en = [
+    "restart computer",
+    "reboot computer",
+    "reboot pc",
+    "restart the pc",
+]
+
+[[commands]]
+id = "sys_shutdown_abort"
+type = "cli"
+cli_cmd = "shutdown"
+cli_args = ["/a"]
+description = "Отменить запланированное выключение или перезагрузку"
+phrases.ru = [
+    "отмени выключение",
+    "отмени выключение компьютера",
+    "отмени перезагрузку",
+    "не выключай компьютер",
+    "стой не выключай",
+]
+phrases.en = [
+    "cancel shutdown",
+    "abort shutdown",
+    "cancel restart",
+]

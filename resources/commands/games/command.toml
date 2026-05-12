@@ -1,0 +1,117 @@
+# Игры: панель Xbox, параметры Windows, другие лаунчеры (Epic, Battle.net).
+# Windows: протоколы должны быть зарегистрированы установленными приложениями.
+
+[[commands]]
+id = "win_game_bar"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "ms-gamingoverlay:"]
+description = "Xbox Game Bar (оверлей записи, производительность)"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "игровая панель",
+    "xbox game bar",
+    "гейм бар",
+    "оверлей xbox",
+    "открой оверлей",
+]
+phrases.en = [
+    "game bar",
+    "xbox game bar",
+    "gaming overlay",
+]
+
+[[commands]]
+id = "win_gaming_settings"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "ms-settings:gaming-gamebar"]
+description = "Параметры → Игры"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "настройки игр",
+    "параметры игр windows",
+    "настройки гейм бара",
+]
+phrases.en = [
+    "gaming settings",
+    "windows gaming settings",
+]
+
+[[commands]]
+id = "launcher_epic"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "com.epicgames.launcher://"]
+description = "Epic Games Launcher"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "открой эпик",
+    "запусти epic games",
+    "эпик геймс",
+    "лаунчер epic",
+]
+phrases.en = [
+    "open epic games",
+    "launch epic launcher",
+    "epic games",
+]
+
+[[commands]]
+id = "launcher_battlenet"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "battlenet://"]
+description = "Battle.net (Blizzard)"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "открой батл нет",
+    "battle net",
+    "близзард",
+    "лаунчер blizzard",
+]
+phrases.en = [
+    "open battle.net",
+    "launch battlenet",
+    "blizzard launcher",
+]
+
+[[commands]]
+id = "launcher_riot"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "riotclient://"]
+description = "Riot Client (если установлен)"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "открой райот",
+    "riot games",
+    "лаунчер riot",
+]
+phrases.en = [
+    "open riot client",
+    "riot launcher",
+]
+
+[[commands]]
+id = "launcher_gog"
+type = "cli"
+cli_cmd = "start"
+cli_args = ["", "goggalaxy://"]
+description = "GOG Galaxy"
+sounds.ru = ["ok1", "ok2", "ok3", "ok4"]
+sounds.en = ["ok1", "ok2", "ok3"]
+phrases.ru = [
+    "открой gog",
+    "gog galaxy",
+    "гог галакси",
+]
+phrases.en = [
+    "open gog galaxy",
+    "gog launcher",
+]
